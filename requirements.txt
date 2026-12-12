@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+statsmodels
+scipy
+shap
+matplotlib
+seaborn
+joblib
+jupyter
+streamlit>=1.40
+plotly
